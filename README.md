@@ -10,6 +10,8 @@ I made it to get started with robotics and hardware and it is recommended for pe
 
 The step files are the parts I modelled myself for more complex parts I went to grabcad and downloaded them.
 
+Link to Onshape (All the modelled parts and the assembly): https://cad.onshape.com/documents/00942ea4ad3aeb5f2a166293/w/0812db870d7ee502d51e67c9/e/753fefbf75af56bc720365c9?renderMode=0&uiState=6b106039c98e77bbfe49ef20
+
 # Components
 
 - 2S 7.4V LiPo battery (plus charger)
