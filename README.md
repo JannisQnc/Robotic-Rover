@@ -33,7 +33,7 @@ On the PCB next to the ATmega328-PU chip sits a 6-pin ISP header, where you can 
 
 # 3D design:
 
-![image alt](https://github.com/JannisQnc/Robotic-Rover/blob/dce53fd3f6eae72d72c6d7883014aa2955f68beb/3D%20assembly%201.png](https://github.com/JannisQnc/Robotic-Rover/blob/02d0d58d6d34f5b7a52d2539e309168f339ff6ca/CAD/3D%20assembly%201.png))
+![image alt](https://github.com/JannisQnc/Robotic-Rover/blob/dce53fd3f6eae72d72c6d7883014aa2955f68beb/3D%20assembly%201.png](https://github.com/JannisQnc/Robotic-Rover/blob/02d0d58d6d34f5b7a52d2539e309168f339ff6ca/CAD/3D%20assembly%201.png)
 
 Schematic:
 
