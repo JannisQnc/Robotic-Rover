@@ -1,0 +1,29 @@
+"Component Count:" 25     
+      
+"Main Components:"      
+  Value Quantity Price Link Note
+  7.4V_LiPo_Battery 1 $3 aliexpress.com/item/1005004661697916.html?gatewayAdapt=glo2bra -
+  100nF_capacitor 2 $1.64 https://www.digikey.com/short/tch2nrrh -
+  220µF_capacitor 1 $0.32 https://www.digikey.com/short/mpwdc517 -
+  470µF_capacitor 1 $0.34 https://www.digikey.com/short/rddp0m3c -
+  1N5822_diode 1 $0.65 https://www.digikey.com/short/z3w8dzz5 -
+  2_servo_motors 1 $1.3 aliexpress.com/item/1005012581564653.html "I could not find a single servo on Amazon"
+  ISP_header 1 $0.33 https://www.digikey.com/short/3pq9j59h "To program the chip"
+  Inductor_33µH 1 $1.74 https://www.digikey.com/short/p15jjj4h -
+  10kohm_resistor 1 $0.10 https://www.digikey.com/short/j9twzmr3 -
+  Slide_switch 2 $1.44 https://www.digikey.com/short/mtv9j9z5 -
+  Rocker_switch 1 $0.64 https://www.digikey.com/short/0427pm3w -
+  LM2596T-5_regulator_switching 1 $5.67 https://www.digikey.com/short/7qzq8r15 -
+  "IR sensor" 5 $4 aliexpress.com/item/1005007175165860.html -
+  "HC_SR04 Ultrasonic sensor" 1 $0.5 aliexpress.com/item/1005005861340356.html -
+  chassis_2DC_motors_2_wheels_kit 1 $3 aliexpress.com/item/1005013735952797.html "I know it's a kit but it contains only components I need"
+  ATmega328-PU_chip 1 $2.87 https://www.digikey.com/short/13bf5phz -
+  PCB 1 $5.2 https://cart.jlcpcb.com/quote?quoteTab=standardPcb -
+  USBasp_AVR_programmer 1 $2.2 aliexpress.com/item/1005008899832048.html "To connect with ISP and computer to program the chip"
+  L298N_motor_driver 1 $1.6 aliexpress.com/item/1005007851125685.html 
+Tools:  Hot_glue_gun 1 $4.6 aliexpress.com/item/1005007182652713.html 
+  M3_screws_nuts_standoffs_assortment 1 $5.7 aliexpress.com/item/1005009013291529.html 
+  Needle_nose_plier 1 $1.8 aliexpress.com/item/1005011814954944.html 
+  Digital_multimeter 1 $10 aliexpress.com/item/1005006530501535.html 
+  Soldering_iron 1 $11.7 aliexpress.com/item/1005013425607623.html 
+  "Jumper wires" 1 $1.5 aliexpress.com/item/1005005297656161.html 
