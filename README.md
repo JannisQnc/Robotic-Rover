@@ -1,11 +1,11 @@
 # Robotic-Rover
-Its a Robotic Rover with IR sensors and an Ultrasonic sensor, so that it can follow lines and avoid obstacles.
+Its a Robotic Rover with 3 to 5 IR sensors right in the front, which enables it to follow lines on the ground and an Ultrasonic sensor mounted onto a servo motor, so that it can avoid obstacles and in addition with the servo find its path through an environment full of obstacles.
 
-It has an On/Off switch and 2 switches where you can enable and disable the 2 modes line following and obstacle avoidance.
+It has an On/Off switch sitting on the chassis and 2 switches directly on the PCB that are for enabling and disabling the 2 modes; line following and obstacle avoidance separately.
 
-I made it to get started with robotics and hardware but it can be fun to watch.
+I made it to get started with robotics and hardware and it is recommended for people at this stage, you learn a lot and it can be fun to watch and build.
 
-The step files are the parts I modelled myself for more complex parts I downloaded them on grabcad.
+The step files are the parts I modelled myself for more complex parts I went to grabcad and downloaded them.
 
 3D design:
 
